@@ -37,27 +37,26 @@ Root cause: [`evidence/root_cause_nan.md`](evidence/root_cause_nan.md).
 Across all **24** Fig. 8 settings, released ReStore’s geometric-mean runtime is
 **~2.63×** the paper’s ReStore bars (≈ **0.38×** the claimed speed).
 
-## Soft-hole closer: stock upstream spot-check
+## Soft-hole closer: stock upstream spot-check ✅
 
-To rule out “you changed the simulator”, this packet runs the **exact**
-`reproduce.sh` arguments on a **clean** tree at `594368d` (no virtual clock, no
-cs632 flags):
+Ran on **unmodified** upstream @ `594368d` (no virtual clock, no cs632 flags),
+exact `reproduce.sh` args. Baselines match; released ReStore does not:
+
+| Cell | LRFU stock / paper | TEMP stock / paper | **ReStore stock / paper** | Paper speedup vs LRFU | Stock speedup vs LRFU |
+|---|---:|---:|---:|---:|---:|
+| C @ 300/800 | 0.98× | 0.98× | **2.87× slower** | 3.51× | **1.20×** |
+| D @ 300/800 | 0.98× | 0.98× | **4.41× slower** | 4.28× | **0.95×** |
+
+Full table + logs: [`evidence/table_stock_spotcheck.md`](evidence/table_stock_spotcheck.md),
+`results/stock_spotcheck/`.
 
 ```bash
-# 1. Clean upstream tree (already: sibling ReStore-stock @ 594368d)
 git clone https://github.com/BU-DiSC/ReStore.git ReStore-stock
 cd ReStore-stock && git checkout 594368d
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j
-
-# 2. Headline cells C & D (and optionally A & B) at 300/800
-ONLY="C:300:800 D:300:800" \
-  STOCK_ROOT=./ReStore-stock \
-  OUT=./ReStore-repro/results/stock_spotcheck \
-  ./ReStore-repro/scripts/stock_fig8_spotcheck.sh
+ONLY="C:300:800 D:300:800" STOCK_ROOT=$PWD/ReStore-stock \
+  ./ReStore-fig8-repro/scripts/stock_fig8_spotcheck.sh
 ```
-
-Results land in `results/stock_spotcheck/stock_spotcheck.csv` and are summarised in
-`evidence/table_stock_spotcheck.md` (filled after the run).
 
 ## Bug-report email
 

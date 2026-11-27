@@ -1,1 +1,7 @@
 letter,workload,t1,t2,policy,total_s,promotions_t2t1,logfile,commit,started_utc
+C,5hf90*10_1e4_rw1_1e6,300,800,LRFU,241.775,97017,results/stock_spotcheck/Results_5hf90*10_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*10_1e4_rw1_1e6_LRFU.log,594368d,2026-11-27T13:13:16Z
+C,5hf90*10_1e4_rw1_1e6,300,800,TEMP,77.124,16614,results/stock_spotcheck/Results_5hf90*10_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*10_1e4_rw1_1e6_TEMP.log,594368d,2026-11-27T13:17:19Z
+C,5hf90*10_1e4_rw1_1e6,300,800,RL,201.247,229862,results/stock_spotcheck/Results_5hf90*10_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*10_1e4_rw1_1e6_RL.log,594368d,2026-11-27T13:18:36Z
+D,5hf90*50_1e4_rw1_1e6,300,800,LRFU,541.392,72151,results/stock_spotcheck/Results_5hf90*50_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*50_1e4_rw1_1e6_LRFU.log,594368d,2026-11-27T13:21:59Z
+D,5hf90*50_1e4_rw1_1e6,300,800,TEMP,137.761,22505,results/stock_spotcheck/Results_5hf90*50_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*50_1e4_rw1_1e6_TEMP.log,594368d,2026-11-27T13:31:01Z
+D,5hf90*50_1e4_rw1_1e6,300,800,RL,568.784,3896,results/stock_spotcheck/Results_5hf90*50_1e4_rw1_1e6/capacity_tests_30-200-500/300-800/output_5hf90*50_1e4_rw1_1e6_RL.log,594368d,2026-11-27T13:33:19Z

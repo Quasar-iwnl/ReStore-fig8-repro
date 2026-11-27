@@ -1,0 +1,18 @@
+Tier1: simulated (read 30 us, write 45 us, 8 I/O threads)
+Tier2: simulated (read 200 us, write 400 us, 4 I/O threads)
+Tier3: simulated (read 500 us, write 2000 us, 2 I/O threads)
+For loop time: 1033926 microseconds
+Total LRFU runtime: 272167340 nanoseconds
+Total requests time: 241775325 microseconds
+
+There are 499706 reads, and 500294 writes.
+
+Number of page hits in Tier1: 307917
+Number of page hits in Tier2: 407918
+Number of page hits in Tier3: 284165
+
+Number of page migrated from Tier2 to Tier1: 97017
+Number of page migrated from Tier3 to Tier2: 41879
+
+Average runtime per call: 393 nanoseconds
+Average runtime per migration: 1959 nanoseconds

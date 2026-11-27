@@ -1,0 +1,14 @@
+Tier1: simulated (read 30 us, write 45 us, 8 I/O threads)
+Tier2: simulated (read 200 us, write 400 us, 4 I/O threads)
+Tier3: simulated (read 500 us, write 2000 us, 2 I/O threads)
+For loop time: 6547116 microseconds
+Total requests time: 201246753 microseconds
+
+There are 499706 reads, and 500294 writes.
+
+Number of page hits in Tier1: 417925
+Number of page hits in Tier2: 472337
+Number of page hits in Tier3: 109738
+
+Number of page upgraded from Tier2 to Tier1: 229862
+Number of page upgraded from Tier3 to Tier2: 98125

@@ -44,8 +44,15 @@ paper’s ReStore bars (geo-mean). TEMP is typically faster than released ReStor
 under drift.
 
 I also ran the same headline cells on an **unmodified** build of `594368d` (no
-instrumentation, stock `restore` CLI, exact `reproduce.sh` flags). Those stock
-logs are in the packet linked below.
+instrumentation, stock `restore` CLI, exact `reproduce.sh` flags):
+
+| Cell | LRFU (paper → stock) | TEMP | ReStore (paper → stock) |
+|---|---|---|---|
+| C @ 300/800 | 246.1 → **241.8 s** | 78.6 → **77.1 s** | 70.2 → **201.2 s** (2.87× paper) |
+| D @ 300/800 | 551.1 → **541.4 s** | 140.0 → **137.8 s** | 128.9 → **568.8 s** (4.41× paper) |
+
+So the Fig. 8 gap is not an artifact of my calibrated simulator. Stock logs are in
+the packet linked below.
 
 ### Suspected bug in the released agent
 
